@@ -10,3 +10,6 @@ Teken een plaatje voor een img. Zo is het duidelijk dat hier een foto/plaatje in
 
 Teken de lijnen van een vierkant los van elkaar -> | | _ _ 
 
+
+
+![IMG_1144](https://github.com/EBok1/the-client-website/assets/144004887/5ce3fea9-9e5d-48d9-86a4-e6aeb7e29edc)
